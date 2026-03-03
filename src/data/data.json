@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "logo": "./images/logo-devlens.svg",
+    "name": "DevLens",
+    "description": "Inspecione rapidamente os layouts de página e visualize os limites dos elementos.",
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "logo": "./images/logo-style-spy.svg",
+    "name": "StyleSpy",
+    "description": "Analise e copie instantaneamente o CSS de qualquer elemento de uma página web.",
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "logo": "./images/logo-speed-boost.svg",
+    "name": "SpeedBoost",
+    "description": "Otimiza o uso de recursos do navegador para acelerar o carregamento da página.",
+    "isActive": false
+  },
+  {
+    "id": 4,
+    "logo": "./images/logo-json-wizard.svg",
+    "name": "JSONWizard",
+    "description": "Formata, valida e aprimora as respostas JSON diretamente no navegador.",
+    "isActive": true
+  },
+  {
+    "id": 5,
+    "logo": "./images/logo-tab-master-pro.svg",
+    "name": "TabMaster Pro",
+    "description": "Organiza as abas do navegador em grupos e sessões.",
+    "isActive": true
+  },
+  {
+    "id": 6,
+    "logo": "./images/logo-viewport-buddy.svg",
+    "name": "ViewportBuddy",
+    "description": "Simula diversas resoluções de tela diretamente no navegador.",
+    "isActive": false
+  },
+  {
+    "id": 7,
+    "logo": "./images/logo-markup-notes.svg",
+    "name": "Markup Notes",
+    "description": "Permite adicionar anotações e notas diretamente em páginas da web para depuração colaborativa.",
+    "isActive": true
+  },
+  {
+    "id": 8,
+    "logo": "./images/logo-grid-guides.svg",
+    "name": "GridGuides",
+    "description": "Sobreponha grades personalizáveis ​​e guias de alinhamento em qualquer página da web.",
+    "isActive": false
+  },
+  {
+    "id": 9,
+    "logo": "./images/logo-palette-picker.svg",
+    "name": "Palette Picker",
+    "description": "Extrai instantaneamente paletas de cores de qualquer página da web.",
+    "isActive": true
+  },
+  {
+    "id": 10,
+    "logo": "./images/logo-link-checker.svg",
+    "name": "LinkChecker",
+    "description": "Analisa e destaca links quebrados em qualquer página.",
+    "isActive": true
+  },
+  {
+    "id": 11,
+    "logo": "./images/logo-dom-snapshot.svg",
+    "name": "DOM Snapshot",
+    "description": "Capture e exporte estruturas DOM rapidamente.",
+    "isActive": false
+  },
+  {
+    "id": 12,
+    "logo": "./images/logo-console-plus.svg",
+    "name": "ConsolePlus",
+    "description": "Console de desenvolvedor aprimorada com filtragem e registro avançados.",
+    "isActive": true
+  }
+]
